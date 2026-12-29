@@ -1447,6 +1447,9 @@ buildFilterBar('filterbar');
 buildFilterBar('filterbarCert');
 buildFilterBar('filterbarCourses');
 renderSources();
+// Open on the latest exam cycle by default
+filters.period = PERIOD_INFO[PERIOD_INFO.length - 1].label;
+syncFilterBars();
 refreshAll();
 renderStudentResults('');
 let initialView = 'overview';
